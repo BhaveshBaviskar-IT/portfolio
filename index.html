@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhavesh Baviskar | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(-45deg, #0f172a, #1e293b, #020617, #0f172a);
+      background-size: 400% 400%;
+      animation: bgAnim 10s ease infinite;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    @keyframes bgAnim {
+      0% {background-position: 0%}
+      50% {background-position: 100%}
+      100% {background-position: 0%}
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+    }
+
+    .typing {
+      color: #0ea5e9;
+      margin-top: 10px;
+      height: 20px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #94a3b8;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: black;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+      box-shadow: 0 0 15px #38bdf8;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.6s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+      border: 1px solid transparent;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      border: 1px solid #38bdf8;
+      box-shadow: 0 0 20px #38bdf8;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+      color: #cbd5f5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+    }
+
+    .hero {
+  padding: 60px 20px;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* IMAGE */
+.hero-img img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  
+  object-fit: cover;        /* MOST IMPORTANT */
+  object-position: center;  /* centers your face */
+
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 20px #38bdf8;
+
+  transition: 0.3s;
+}
+
+/* TEXT */
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+<header class="hero">
+  
+  <div class="hero-container">
+    
+    <!-- LEFT: IMAGE -->
+    <div class="hero-img">
+      <img src="profile.jpeg" alt="Bhavesh Baviskar">
+    </div>
+
+    <!-- RIGHT: TEXT -->
+    <div class="hero-text">
+      <h1>Bhavesh Vinod Baviskar</h1>
+      <div class="typing" id="typing"></div>
+      <p>Information Technology Student | MIT Academy of Engineering</p>
+
+      <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+
+  </div>
+
+</header>
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am an Information Technology student at MIT Academy of Engineering with a passion for building innovative solutions in software and electronics. I enjoy working on real-world projects, hackathons, and continuously improving my technical skills.
+  </p>
+</section>
+
+<section>
+  <h2>🚀 Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+      <h3>🌾 Krishi AI Guardian</h3>
+      <p><b>Smart Decision Assistant for Farmers</b></p>
+      <ul>
+        <li>📸 Crop Disease Detection (AI)</li>
+        <li>🌦️ Weather-based crop suggestion</li>
+        <li>💰 Market price prediction</li>
+        <li>💧 Smart irrigation guidance</li>
+        <li>🗣️ Voice assistant (Hindi/Marathi)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>📦 QR File Transfer System (ESP32 + IoT)</h3>
+      <ul>
+        <li>📱 QR-based upload</li>
+        <li>☁️ Google Drive storage</li>
+        <li>📊 Google Sheets logging</li>
+        <li>📡 ESP32 data fetch</li>
+        <li>🖥️ OLED display</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>💡 Automatic Light Controller</h3>
+      <p>Smart lighting based on environment</p>
+    </div>
+
+    <div class="card">
+      <h3>🗳️ Fingerprint Voting System</h3>
+      <p>Secure biometric voting system</p>
+    </div>
+
+    <div class="card">
+      <h3>🔐 Digital Legacy Locker</h3>
+      <p>Secure data storage platform</p>
+    </div>
+
+    <div class="card">
+      <h3>🧠 Invisible Burnout Detector</h3>
+      <p>AI-based stress detection system</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h1>💻 Skills</h1>
+  <h2>HTML, CSS, JavaScript, Python, Firebase, Arduino, AI/ML</h2>
+</section>
+
+<section>
+  <h2>📞 Contact</h2>
+  <p>📞 7498440760</p>
+  <p>📧 bhaveshbaviskar2007@gmail.com</p>
+  <p>🔗 github.com/BhaveshBaviskar-IT</p>
+</section>
+
+<footer>
+  <p>© 2026 Bhavesh Baviskar</p>
+</footer>
+
+<script>
+/* Typing Animation */
+const roles = ["IT Engineer", "AI Developer", "Hackathon Builder 🚀"];
+let i = 0, j = 0;
+
+function type() {
+  if (j < roles[i].length) {
+    document.getElementById("typing").innerHTML += roles[i][j];
+    j++;
+    setTimeout(type, 80);
+  } else {
+    setTimeout(() => {
+      document.getElementById("typing").innerHTML = "";
+      j = 0;
+      i = (i + 1) % roles.length;
+      type();
+    }, 1000);
+  }
+}
+type();
+
+/* Scroll Reveal */
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
